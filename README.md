@@ -1,5 +1,5 @@
 
-# Indian Airline Operations, Customer Experience & Profitability Analysis
+# Indian Airline Analysis
 
 ## Project Overview
 This project analyzes Indian airline operations, customer experience, and financial performance using Power BI. It uses approximately 40,000 flight records to identify operational patterns and generate meaningful business insights.
